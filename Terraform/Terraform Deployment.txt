@@ -1,0 +1,3 @@
+Subscription ID (924bb45a-...) pada baris log pembuatan resource.   
+Log Analytics Workspace ID (cf93fdc8-...) pada bagian Outputs.   
+Nama lengkap pada judul tab terminal, prompt hijau, serta kolom pemilik berkas pada output ls -la. 
