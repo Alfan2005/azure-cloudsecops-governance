@@ -1,4 +1,4 @@
-# 01 — Azure CloudSecOps: Cloud Governance & Security Posture
+# Azure CloudSecOps: Cloud Governance & Security Posture
 
 Implementasi kontrol tata kelola keamanan *cloud*, pembatasan hak akses berbasis peran (*RBAC*), segmentasi jaringan, serta verifikasi *audit logging* pada lingkungan Microsoft Azure.
 
